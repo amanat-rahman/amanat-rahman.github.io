@@ -173,7 +173,7 @@ main { padding-block: 2.5rem 4rem; }
 .chip--link:hover { border-color: var(--accent); color: var(--accent); }
 
 /* Hero ------------------------------------------------------------------- */
-.hero { display: grid; grid-template-columns: minmax(0, 1fr) 15.5rem; gap: 3rem; align-items: start; padding-top: 1.5rem; }
+.hero { display: grid; grid-template-columns: minmax(0, 1fr) 15.5rem; gap: 5rem; align-items: start; padding-top: 1.5rem; }
 .hero__side { display: grid; gap: 1.5rem; align-content: start; }
 .home-news .section-heading { margin-bottom: .6rem; }
 .hero__contact .contact { grid-template-columns: 1fr; gap: 1.1rem; padding: 0; background: none; border: 0; border-radius: 0; }
