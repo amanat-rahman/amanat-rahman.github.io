@@ -40,19 +40,17 @@ bio:
 interests:
   focus: Data-driven decision making under uncertainty.
   methodology:
-    - Stochastic optimization
     - Two-stage stochastic programming
-    - Decomposition algorithms
+    - Integer L-shaped decomposition and branch-and-cut
     - Mixed-integer linear programming
     - Multi-objective and set-valued optimization
-    - Machine learning and AI for prediction
-    - Business analytics
+    - Machine learning for prediction (neural networks, Kalman filtering, survival analysis)
   applications:
-    - Healthcare operations management
-    - Airline network planning and transportation systems
-    - Semiconductor manufacturing process control
+    - Healthcare operations and outpatient appointment scheduling
+    - Air cargo network planning
     - Supply chain network design
-    - Decision analytics
+    - Supply chain analytics and forecasting
+    - Semiconductor manufacturing (virtual metrology)
 
 # Contact block at the bottom of the home page.
 contact:
