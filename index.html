@@ -16,19 +16,6 @@ description: Amanat Ur Rahman, Ph.D. candidate in Industrial and Systems Enginee
       {%- endfor -%}
     </div>
 
-    <div class="home-news">
-      {% include section-heading.html eyebrow="Updates" title="Recent news" %}
-      <ol class="news">
-        {%- assign items = site.data.news | sort: "date" | reverse -%}
-        {%- for n in items limit: 4 -%}
-        <li class="news__item">
-          <time class="news__date" datetime="{{ n.date }}">{{ n.date | date: "%b %Y" }}</time>
-          <p class="news__text">{{ n.text }}</p>
-        </li>
-        {%- endfor -%}
-      </ol>
-      <p class="more"><a href="{{ '/news/' | relative_url }}">All news {% include icon.html name="arrow" %}</a></p>
-    </div>
   </div>
 
   <aside class="hero__side">
@@ -41,6 +28,20 @@ description: Amanat Ur Rahman, Ph.D. candidate in Industrial and Systems Enginee
       {% include contact.html %}
     </div>
   </aside>
+</section>
+
+<section class="section section--tight home-news">
+  {% include section-heading.html eyebrow="Updates" title="Recent news" %}
+  <ol class="news">
+    {%- assign items = site.data.news | sort: "date" | reverse -%}
+    {%- for n in items limit: 4 -%}
+    <li class="news__item">
+      <time class="news__date" datetime="{{ n.date }}">{{ n.date | date: "%b %Y" }}</time>
+      <p class="news__text">{{ n.text }}</p>
+    </li>
+    {%- endfor -%}
+  </ol>
+  <p class="more"><a href="{{ '/news/' | relative_url }}">All news {% include icon.html name="arrow" %}</a></p>
 </section>
 
 <section class="section">
