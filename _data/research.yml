@@ -1,12 +1,12 @@
 intro: >-
-  Exact optimization methods for systems that must commit capacity before demand is known,
-  and algorithms that make those models solvable at operational scale.
+  Data-driven decision making under uncertainty: exact stochastic optimization methods and the
+  algorithms that make them solvable at operational scale.
 
 # Scholarly research. Keep rows short: the Outcome line should say what a decision
 # maker gets, not how hard the instance was to solve.
 research:
   - title: Two-stage stochastic optimization for outpatient clinic scheduling under uncertainty
-    status: Ph.D. dissertation, working paper to be submitted to Manufacturing & Service Operations Management
+    status: Ph.D. dissertation, to be submitted to Manufacturing & Service Operations Management (M&SOM)
     collaborators: with T. Giovannelli, K. S. Shehadeh, and J. Shi
     period: 2023 to present
     tags: [Stochastic programming, Enhanced integer L-shaped method, Branch-and-cut, Healthcare]
@@ -19,7 +19,7 @@ research:
         text: A booking plan that assigns scheduled patients to providers and appointment slots and sets which slots to overbook or hold for walk-in patients. The enhanced integer L-shaped method solves to optimality instances that Gurobi alone leaves unsolved within two hours.
 
   - title: "Allocating open-access appointment slots in a single-provider session: a two-stage stochastic multi-objective program with an integer first stage"
-    status: Ph.D. dissertation, in preparation for submission in 2027
+    status: Ph.D. dissertation, in preparation for submission to Operations Research
     collaborators: with T. Giovannelli
     period: 2023 to present
     tags: [Multi-objective optimization, Set-valued optimization, Two-stage stochastic programming, Healthcare]
@@ -102,17 +102,3 @@ projects:
     bullets:
       - "Authored five online, self-paced instructional modules: IT Basics, Network Foundations, Network Security, Risk Analysis, and Capstone."
 
-  - title: Supply chain performance analysis, GlaxoSmithKline Bangladesh
-    org: Ahsanullah University of Science and Technology
-    period: "2014"
-    tags: [Supply chain analysis, Pharmaceutical operations]
-    bullets:
-      - Undergraduate research analyzing the supply chain performance of GlaxoSmithKline Bangladesh Limited, with suggestions for improvement.
-
-  - title: Water sprinkler system design and fabrication
-    org: Ahsanullah University of Science and Technology
-    period: "2014"
-    tags: [Product design, Fabrication]
-    bullets:
-      - Designed and fabricated a simplified automated water sprinkler system.
-      - Published in Procedia Engineering.
