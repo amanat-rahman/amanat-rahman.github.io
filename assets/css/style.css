@@ -179,7 +179,7 @@ main { padding-block: 2.5rem 4rem; }
 .hero__contact .contact { grid-template-columns: 1fr; gap: 1.1rem; padding: 0; background: none; border: 0; border-radius: 0; }
 .hero__contact .contact address, .hero__contact .contact__list { font-size: .88rem; }
 .hero .lede { max-width: 60ch; }
-.hero__bio { margin-top: 1.5rem; max-width: 62ch; color: var(--ink-2); }
+.hero__bio { margin-top: 1.5rem; color: var(--ink-2); }  /* fills the column up to the photo */
 .hero__bio a { color: var(--ink); }
 .hero__photo { margin: 0; }
 .hero__frame img { width: 100%; border-radius: var(--radius); box-shadow: var(--shadow); object-fit: cover; aspect-ratio: 4 / 3.4; }

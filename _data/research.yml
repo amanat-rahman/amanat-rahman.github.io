@@ -1,6 +1,6 @@
 intro: >-
-  Data-driven decision making under uncertainty: exact stochastic optimization methods and the
-  algorithms that make them solvable at operational scale.
+  Data-driven decision making under uncertainty: exact stochastic optimization methods and
+  algorithms.
 
 # Scholarly research. Keep rows short: the Outcome line should say what a decision
 # maker gets, not how hard the instance was to solve.
