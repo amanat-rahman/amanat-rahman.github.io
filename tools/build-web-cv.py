@@ -5,8 +5,7 @@ Rebuild the CV PDF that the website serves.
 Source: Amanat's general academic CV (cv_AR_cowork/academic_cv/Amanat_Ur_Rahman_CV_general.tex),
 the version not tied to any job posting. The website copy differs from it in:
   * no phone number
-  * email obfuscated, with no mailto link, so the PDF text layer holds no
-    machine-readable address
+  * email shown in full with a mailto link, as on the website (Amanat, 8 Dec 2026)
   * no GPA or CGPA
   * no References section (referees' names and contact details stay private)
   * "Ph.D. Student" in the header until CANDIDATE below is set to True
@@ -37,7 +36,6 @@ SRC_NAME = "Amanat_Ur_Rahman_CV_general.tex"
 STY_NAME = "cv_academic_style_AR.sty"
 OUT = pathlib.Path(__file__).resolve().parent.parent / "assets" / "pdf" / "Amanat_Ur_Rahman_CV.pdf"
 
-EMAIL_SAFE = "rahmanah\\,[at]\\,mail\\,[dot]\\,uc\\,[dot]\\,edu"
 
 
 def patch(text):
@@ -54,10 +52,8 @@ def patch(text):
     if "\\def\\CVTRACK{research}" not in text:
         sub(r"\\def\\CVTRACK\{\w+\}", r"\\def\\CVTRACK{research}", "CVTRACK switch")
 
-    # Contact line: drop the phone, replace the mailto link with the obfuscated address.
+    # Contact line: drop the phone; the email stays as written, with its mailto link.
     sub(r"\+1 \(502\) 340-6559\\cvsep\s*", "", "phone in contact line")
-    sub(r"\\href\{mailto:rahmanah@mail\.uc\.edu\}\{rahmanah@mail\.uc\.edu\}",
-        lambda m: EMAIL_SAFE, "email in contact line")
 
     # Every GPA or CGPA, wherever it sits on the line.
     sub(r"\s*\\hfill\s*C?GPA:\s*[0-9.]+/4\.00", "", "GPA lines", count=0)
@@ -89,7 +85,7 @@ def patch(text):
 def verify(pdf):
     """Refuse to publish a PDF that still carries private details."""
     raw = pdf.read_bytes()
-    for probe in (b"mailto", b"340-6559", b"rahmanah@"):
+    for probe in (b"340-6559",):
         if probe in raw:
             sys.exit(f"Refusing to publish: {probe.decode()!r} is still in the PDF.")
     try:
@@ -97,7 +93,7 @@ def verify(pdf):
                              text=True, check=True).stdout
     except (FileNotFoundError, subprocess.CalledProcessError):
         sys.exit("pdftotext unavailable; cannot verify the PDF, so it was not published.")
-    probes = ["GPA", "502", "@", "Phone", "References", "Neptune", "AWS"]
+    probes = ["GPA", "502", "Phone", "References", "Neptune", "AWS"]
     if not CANDIDATE:
         probes.append("Candidate")
     for probe in probes:
