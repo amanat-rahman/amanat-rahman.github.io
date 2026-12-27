@@ -3,6 +3,11 @@
 # text may contain HTML: <em> for titles, <a> for conference links. Use the >- block form
 # so colons and quotes in titles need no escaping.
 
+- date: 2026-12-01
+  text: >-
+    I served as recitation instructor for ISE 4012, Probabilistic Systems Models, at the
+    University of Cincinnati.
+
 - date: 2026-11-20
   text: >-
     I passed my Ph.D. candidacy exam, in which I presented my dissertation proposal,
