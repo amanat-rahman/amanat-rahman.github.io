@@ -53,7 +53,7 @@ research:
       - label: Summary
         text: As an M.S. student at the University of Louisville, I built a multi-task Cox proportional hazards model that treats each transplant center as its own task to quantify the center-level factors affecting one-year post-heart-transplant survival.
 
-  - title: Grey-based neural networks for supply chain performance prediction
+  - title: "Artificial intelligence approach to predict supply chain performance: Implications for sustainability"
     status: Published in Sustainability, 2024
     collaborators: with S. M. Ali, G. Kabir, and S. K. Paul
     period: 2018 to 2020
