@@ -15,13 +15,12 @@ institutions:
     unit: Department of Mechanical, Materials, and Industrial Engineering
     location: Cincinnati, OH, USA
     period: "2026"
+    role_summary: Recitation / Guest Instructor
     roles:
       - title: Recitation Instructor
-        period: December 2026
+        period: April and December 2026
       - title: Guest Instructor
         period: October 2026
-      - title: Recitation Instructor
-        period: April 2026
     groups:
       - courses:
           - code: ISE 4012

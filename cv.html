@@ -94,12 +94,12 @@ description: Curriculum vitae of Amanat Ur Rahman. Education, research and indus
     <li class="entry">
       <div class="entry__when">{{ inst.period }}</div>
       <div class="entry__body">
-        <p class="entry__title">{% for r in inst.roles %}{{ r.title }}{% if inst.roles.size > 1 %} ({{ r.period }}){% endif %}{% unless forloop.last %}; {% endunless %}{% endfor %}</p>
+        <p class="entry__title">{% if inst.role_summary %}{{ inst.role_summary }}{% else %}{% for r in inst.roles %}{{ r.title }}{% if inst.roles.size > 1 %} ({{ r.period }}){% endif %}{% unless forloop.last %}; {% endunless %}{% endfor %}{% endif %}</p>
         <p class="entry__org">{{ inst.name }} · {{ inst.location }}</p>
         {%- if inst.summary %}<p class="entry__note">{{ inst.summary }}</p>{% endif -%}
         <ul class="entry__list">
           {%- for g in inst.groups -%}{%- for c in g.courses -%}
-          <li><span class="label label--code">{{ c.code }}</span> {{ c.title }}{% if c.lab %} (laboratory){% endif %}{% if c.audience %}, for {{ c.audience }} students{% endif %}</li>
+          <li><span class="label label--code">{{ c.code }}</span> {{ c.title }}{% if c.lab %} (laboratory){% endif %}{% if c.audience %}, for {{ c.audience }} students{% endif %}{% if inst.role_summary and c.term %}, {{ c.term }}{% endif %}</li>
           {%- endfor -%}{%- endfor -%}
         </ul>
       </div>
