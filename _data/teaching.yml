@@ -27,7 +27,7 @@ institutions:
           - code: ISE 4012
             title: Probabilistic Systems Models
             term: December 2026
-            topics: Robust optimization, chance constraints, game theory, Markov chains, queuing theory
+            topics: Stochastic optimization, robust optimization, chance constraints, game theory, Markov chains, queuing theory
           - code: MECH 6074
             title: Quality Control (graduate)
             term: October 2026
