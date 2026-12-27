@@ -17,7 +17,7 @@ institutions:
     period: "2026"
     roles:
       - title: Recitation Instructor
-        period: November 2026
+        period: December 2026
       - title: Guest Instructor
         period: October 2026
       - title: Recitation Instructor
@@ -26,7 +26,7 @@ institutions:
       - courses:
           - code: ISE 4012
             title: Probabilistic Systems Models
-            term: November 2026
+            term: December 2026
             topics: Robust optimization, chance constraints, game theory, Markov chains, queuing theory
           - code: MECH 6074
             title: Quality Control (graduate)
